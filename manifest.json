@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Lead Checker",
+    "version": "1.1",
+    "permissions": [
+        "cookies",
+        "activeTab",
+        "tabs",
+        "sidePanel"
+    ],
+    "host_permissions": [
+        "https://admissions.paruluniversity.ac.in/*"
+    ],
+    "action": {
+        "default_title": "Open Lead Checker"
+    },
+    "side_panel": {
+        "default_path": "popup.html"
+    },
+    "background": {
+        "service_worker": "background.js"
+    }
+}
